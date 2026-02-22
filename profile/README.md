@@ -33,7 +33,7 @@ To create innovative, sustainable, and human-centered architectural solutions th
 ---
 
 ### 💻 Digital Built Environment
-- Digital Twin for buildings  
+- Digital for buildings  
 - Smart construction workflows  
 - Parametric & computational design  
 - AI-assisted architectural analysis  
