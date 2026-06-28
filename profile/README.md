@@ -1,8 +1,8 @@
-# 🏛️ Arsworks
+# 🏛️ Q. Gamma
 
 **Architecture • Construction • Digital Innovation**
 
-Arsworks is an architecture and construction organization dedicated to delivering end-to-end solutions — from conceptual design to real-world construction execution.
+Q. Gamma is an architecture and construction organization dedicated to delivering end-to-end solutions — from conceptual design to real-world construction execution.
 
 We believe architecture is not only about buildings, but about shaping sustainable environments, advancing human living standards, and integrating technology into the built world.
 
